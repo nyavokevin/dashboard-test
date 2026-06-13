@@ -1,0 +1,15 @@
+<?php
+namespace App\Repository;
+
+use App\Models\Client;
+use App\Repository\Interfaces\ClientRepositoryInterface;
+
+class ClientRepository extends BaseRepository implements ClientRepositoryInterface
+{
+    public function __construct(Client $model)
+    {
+        parent::__construct($model);
+    }
+
+    // You can implement client-specific methods here if needed
+}
